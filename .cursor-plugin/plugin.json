@@ -1,0 +1,18 @@
+{
+  "name": "nesttrack",
+  "displayName": "NestTrack",
+  "version": "1.0.0",
+  "description": "Real estate CRM for agents: ask about your to-dos, deals, appointments, clients and follow-ups, add notes and to-dos, and plan your videos with NestTrack.",
+  "author": {
+    "name": "NestTrack",
+    "email": "hi@nesttrack.io"
+  },
+  "homepage": "https://nesttrack.io",
+  "repository": "https://github.com/tgaruccio/nesttrack-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": ["nesttrack", "real-estate", "crm", "realtor", "deals", "clients", "follow-ups", "appointments", "mcp"],
+  "category": "integrations",
+  "tags": ["nesttrack", "real-estate", "crm", "mcp"],
+  "mcpServers": "./mcp.json"
+}

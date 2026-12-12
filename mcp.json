@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nesttrack": {
+      "type": "http",
+      "url": "https://mcp.nesttrack.io/mcp"
+    }
+  }
+}
